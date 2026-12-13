@@ -1,0 +1,976 @@
+[
+  {
+    "title": "Progress in clay–polymer nanocomposite adsorbents for wastewater treatment: synthesis and computational insights into adsorption mechanisms",
+    "authors": [
+      "H Abara",
+      "R Basmadjian",
+      "FZ Semlali"
+    ],
+    "venue": "Journal of Molecular Liquids, 129846, 2026",
+    "year": "2026",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:bFI3QPDXJZMC"
+  },
+  {
+    "title": "Uniform LLM-Based Framework for Explainable Recommender Systems",
+    "authors": [
+      "H Laktaoui",
+      "M Lechiakh",
+      "R Basmadjian",
+      "L Azizi"
+    ],
+    "venue": "International Conference on Pattern Recognition, 294-309, 2026",
+    "year": "2026",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:_xSYboBqXhAC"
+  },
+  {
+    "title": "EMsecBERT: A Fine-tuned BERT-based Model for Automated Cybersecurity Threat Analysis of Electric Mobility",
+    "authors": [
+      "S Samouche",
+      "A Motii",
+      "MEL Hamlaoui",
+      "R Basmadjian"
+    ],
+    "venue": "Proceedings of the 2026 ACM Sustainability Week, 129-138, 2026",
+    "year": "2026",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:f2IySw72cVMC"
+  },
+  {
+    "title": "A Methodology to Assess Power Modeling in Energy-Aware Federated Learning on Heterogeneous Mobile Devices",
+    "authors": [
+      "C Jallouli",
+      "K Boubouh",
+      "R Basmadjian"
+    ],
+    "venue": "arXiv preprint arXiv:2605.27601, 2026",
+    "year": "2026",
+    "category": "arXiv",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:D03iK_w7-QYC"
+  },
+  {
+    "title": "TOUBKAL: a high-performance supercomputer powering scientific research in Africa: I. Kissami et al.",
+    "authors": [
+      "I Kissami",
+      "R Basmadjian",
+      "O Chakir",
+      "MR Abid"
+    ],
+    "venue": "The Journal of Supercomputing 81 (15), 1401, 2025",
+    "year": "2025",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:yD5IFk8b50cC"
+  },
+  {
+    "title": "DSM Opportunities and Demand Flexibility",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Demand-Side Energy and Power Management in Data Centers: Are Data Centers …, 2025",
+    "year": "2025",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:4OULZ7Gr8RgC"
+  },
+  {
+    "title": "Analytical Power Prediction Models",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Demand-Side Energy and Power Management in Data Centers: Are Data Centers …, 2025",
+    "year": "2025",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:fPk4N6BV_jEC"
+  },
+  {
+    "title": "Orchestration to Optimize Energy and Demand",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Demand-Side Energy and Power Management in Data Centers: Are Data Centers …, 2025",
+    "year": "2025",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:u_35RYKgDlwC"
+  },
+  {
+    "title": "Power and Smart Grid",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Demand-Side Energy and Power Management in Data Centers: Are Data Centers …, 2025",
+    "year": "2025",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:rO6llkc54NcC"
+  },
+  {
+    "title": "Power and Performance Trade-Off Analysis",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Demand-Side Energy and Power Management in Data Centers: Are Data Centers …, 2025",
+    "year": "2025",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:3s1wT3WcHBgC"
+  },
+  {
+    "title": "Navigating the Data Center Dilemma in a Rapidly Evolving Digital World",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Demand-Side Energy and Power Management in Data Centers: Are Data Centers …, 2025",
+    "year": "2025",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:ZHo1McVdvXMC"
+  },
+  {
+    "title": "Demand-Side Management",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Demand-Side Energy and Power Management in Data Centers: Are Data Centers …, 2025",
+    "year": "2025",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:SeFeTyx0c_EC"
+  },
+  {
+    "title": "THERMODSET: Anomaly-Free and Open-Source Dataset for Thermal Modeling",
+    "authors": [
+      "R Basmadjian",
+      "N Es-Sakali",
+      "S Tachrimant"
+    ],
+    "venue": "Proceedings of the 16th ACM International Conference on Future and …, 2025",
+    "year": "2025",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:HoB7MX3m0LUC"
+  },
+  {
+    "title": "Evaluating the energy efficiency of toubkal hpc: insights for the green500 rankings and its metric",
+    "authors": [
+      "I Kissami",
+      "R Basmadjian",
+      "A Zahir"
+    ],
+    "venue": "Proceedings of the 16th ACM International Conference on Future and …, 2025",
+    "year": "2025",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:pqnbT2bcN3wC"
+  },
+  {
+    "title": "Impact of Sparsification and Quantization on Energy Consumption in Federated Learning",
+    "authors": [
+      "O Marnissi",
+      "K Boubouh",
+      "HEL Hammouti",
+      "EH Bergou",
+      "R Basmadjian"
+    ],
+    "venue": "International Conference on Networked Systems, 230-240, 2025",
+    "year": "2025",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:a0OBvERweLwC"
+  },
+  {
+    "title": "Demand-Side Energy and Power Management in Data Centers",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Cham: Springer Nature Switzerland, 2025",
+    "year": "2025",
+    "category": "Books",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:zA6iFVUQeVQC"
+  },
+  {
+    "title": "Domain-Specific Modeling Language for Security Analysis of EV Charging Infrastructure",
+    "authors": [
+      "A Motii",
+      "M El Hamlaoui",
+      "R Basmadjian"
+    ],
+    "venue": "Energies 17 (23), 5832, 2024",
+    "year": "2024",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:g5m5HwL7SMYC"
+  },
+  {
+    "title": "Anomaly Detection in Weather and Irradiation Data: A Study of 12 German Cities",
+    "authors": [
+      "RB Akodu",
+      "T Sanda",
+      "R Oyewole",
+      "I Chairi",
+      "R Basmadjian"
+    ],
+    "venue": "International Conference on Computing and Communication Networks, 729-753, 2024",
+    "year": "2024",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:cFHS6HbyZ2cC"
+  },
+  {
+    "title": "Efficacy of temporal and spatial abstraction for training accurate machine learning models: A case study in smart thermostats",
+    "authors": [
+      "K Boubouh",
+      "R Basmadjian",
+      "O Ardakanian",
+      "A Maurer",
+      "R Guerraoui"
+    ],
+    "venue": "Energy and Buildings 296, 113377, 2023",
+    "year": "2023",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:35N4QoGY0k4C"
+  },
+  {
+    "title": "PePTM: An Efficient and Accurate Personalized P2P Learning Algorithm for Home Thermal Modeling",
+    "authors": [
+      "K Boubouh",
+      "R Basmadjian",
+      "O Ardakanian",
+      "A Maurer",
+      "R Guerraoui"
+    ],
+    "venue": "Energies 16 (18), 6594, 2023",
+    "year": "2023",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:2P1L_qKh6hAC"
+  },
+  {
+    "title": "Assessing arima-based forecasts for the percentage of renewables in Germany: insights and lessons for the future",
+    "authors": [
+      "R Basmadjian",
+      "A Shaafieyoun"
+    ],
+    "venue": "Energies 16 (16), 6005, 2023",
+    "year": "2023",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:70eg2SAEIzsC"
+  },
+  {
+    "title": "Queuing theory models for (fault-tolerant) quantum circuits: Analysis and optimization",
+    "authors": [
+      "R Basmadjian",
+      "A Paler"
+    ],
+    "venue": "Quantum computing: circuits, systems, automation and applications, 141-155, 2023",
+    "year": "2023",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:ldfaerwXgEUC"
+  },
+  {
+    "title": "Power profiler: Monitoring energy consumption of ML algorithms on android mobile devices",
+    "authors": [
+      "K Boubouh",
+      "R Basmadjian"
+    ],
+    "venue": "Companion Proceedings of the 14th ACM International Conference on Future …, 2023",
+    "year": "2023",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:vV6vV6tmYwMC"
+  },
+  {
+    "title": "Little’s law in a single-server system with inactive state for demand-response in data centers with green SLAs",
+    "authors": [
+      "A Golovin",
+      "R Basmadjian",
+      "S Astafiev",
+      "A Rumyantsev"
+    ],
+    "venue": "Companion Proceedings of the 14th ACM International Conference on Future …, 2023",
+    "year": "2023",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:lSLTfruPkqcC"
+  },
+  {
+    "title": "Efficient and accurate peer-to-peer training of machine learning based home thermal models",
+    "authors": [
+      "K Boubouh",
+      "R Basmadjian",
+      "O Ardakanian",
+      "A Maurer",
+      "R Guerraoui"
+    ],
+    "venue": "Proceedings of the 14th ACM international conference on future energy …, 2023",
+    "year": "2023",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:J_g5lzvAfSwC"
+  },
+  {
+    "title": "On the advantages of P2P ML on mobile devices",
+    "authors": [
+      "R Basmadjian",
+      "K Boubouh",
+      "A Boussetta",
+      "R Guerraoui",
+      "A Maurer"
+    ],
+    "venue": "Proceedings of the thirteenth ACM international conference on future energy …, 2022",
+    "year": "2022",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:ns9cj8rnVeAC"
+  },
+  {
+    "title": "Evaluating asynchronous speed scaling policies in high-performance data centres with heavy tails",
+    "authors": [
+      "A Rumyantsev",
+      "R Basmadjian",
+      "S Astafiev",
+      "A Golovin"
+    ],
+    "venue": "Proceedings of the Thirteenth ACM International Conference on Future Energy …, 2022",
+    "year": "2022",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:O3NaXMp0MMsC"
+  },
+  {
+    "title": "Three-level modeling of a speed-scaling supercomputer",
+    "authors": [
+      "A Rumyantsev",
+      "R Basmadjian",
+      "S Astafiev",
+      "A Golovin"
+    ],
+    "venue": "Annals of Operations Research, 1-29, 2022",
+    "year": "2022",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:GnPB-g6toBAC"
+  },
+  {
+    "title": "Halving the width of Toffoli-based constant modular addition to qubits",
+    "authors": [
+      "O Oumarou",
+      "A Paler",
+      "R Basmadjian"
+    ],
+    "venue": "Physical Review A 105 (5), 052436, 2022",
+    "year": "2022",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:bEWYMUwI8FkC"
+  },
+  {
+    "title": "On the realistic worst-case analysis of quantum arithmetic circuits",
+    "authors": [
+      "A Paler",
+      "O Oumarou",
+      "R Basmadjian"
+    ],
+    "venue": "IEEE Transactions on Quantum Engineering 3, 1-11, 2022",
+    "year": "2022",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:iH-uZ7U-co4C"
+  },
+  {
+    "title": "ARIMA-based forecasts for the share of renewable energy sources: The case study of Germany",
+    "authors": [
+      "R Basmadjian",
+      "A Shaafieyoun"
+    ],
+    "venue": "2022 3rd international conference on smart grid and renewable energy (SGRE), 1-6, 2022",
+    "year": "2022",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:BqipwSGYUEgC"
+  },
+  {
+    "title": "Dynamic pricing for charging of EVs with Monte Carlo tree search",
+    "authors": [
+      "J Mrkos",
+      "R Basmadjian"
+    ],
+    "venue": "Smart Cities 5 (1), 223-240, 2022",
+    "year": "2022",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:NMxIlDl6LWMC"
+  },
+  {
+    "title": "Energy cost of quantum circuit optimisation: Predicting that optimising Shor’s algorithm circuit uses 1 GWh",
+    "authors": [
+      "A Paler",
+      "R Basmadjian"
+    ],
+    "venue": "ACM transactions on quantum computing 3 (1), 1-14, 2022",
+    "year": "2022",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:hMod-77fHWUC"
+  },
+  {
+    "title": "Day-ahead forecasting of the percentage of renewables based on time-series statistical methods",
+    "authors": [
+      "R Basmadjian",
+      "A Shaafieyoun",
+      "S Julka"
+    ],
+    "venue": "Energies 14 (21), 7443, 2021",
+    "year": "2021",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:JV2RwH3_ST0C"
+  },
+  {
+    "title": "Fast quantum circuit simulation using hardware accelerated general purpose libraries",
+    "authors": [
+      "O Oumarou",
+      "A Paler",
+      "R Basmadjian"
+    ],
+    "venue": "2021 IEEE Computer Society Annual Symposium on VLSI (ISVLSI), 437-440, 2021",
+    "year": "2021",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:maZDTaKrznsC"
+  },
+  {
+    "title": "Fast swapping in a quantum multiplier modelled as a queuing network",
+    "authors": [
+      "EE Dobbs",
+      "R Basmadjian",
+      "A Paler",
+      "JS Friedman"
+    ],
+    "venue": "International conference on reversible computation, 256-265, 2021",
+    "year": "2021",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:isC4tDSrTZIC"
+  },
+  {
+    "title": "A three-level modelling approach for asynchronous speed scaling in high-performance data centres",
+    "authors": [
+      "A Rumyantsev",
+      "R Basmadjian",
+      "A Golovin",
+      "S Astafiev"
+    ],
+    "venue": "Proceedings of the Twelfth ACM International Conference on Future Energy …, 2021",
+    "year": "2021",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:k_IJM867U9cC"
+  },
+  {
+    "title": "Communication vulnerabilities in electric mobility hcp systems: A semi-quantitative analysis",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Smart Cities 4 (1), 405-428, 2021",
+    "year": "2021",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:TFP_iSt0sucC"
+  },
+  {
+    "title": "Day-Ahead Forecasting of the Percentage of Renewables Based on Time-Series Statistical Methods. Energies 2021, 14, 7443",
+    "authors": [
+      "R Basmadjian",
+      "A Shaafieyoun",
+      "S Julka"
+    ],
+    "venue": "s Note: MDPI stays neutral with regard to jurisdictional claims in published …, 2021",
+    "year": "2021",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:M05iB0D1s5AC"
+  },
+  {
+    "title": "A Reference Architecture for Interoperable Reservation Systems in Electric Vehicle Charging",
+    "authors": [
+      "R Basmadjian",
+      "B Kirpes",
+      "J Mrkos",
+      "M Cuchý"
+    ],
+    "venue": "Smart Cities 3 (4), 1405-1427, 2020",
+    "year": "2020",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:4JMBOYKVnBMC"
+  },
+  {
+    "title": "Parallelizing the queries in a bucket-brigade quantum random access memory",
+    "authors": [
+      "A Paler",
+      "O Oumarou",
+      "R Basmadjian"
+    ],
+    "venue": "Physical Review A 102 (3), 032608, 2020",
+    "year": "2020",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:_Qo2XoVZTnwC"
+  },
+  {
+    "title": "QUANTIFY: A framework for resource analysis and design verification of quantum circuits",
+    "authors": [
+      "O Oumarou",
+      "A Paler",
+      "R Basmadjian"
+    ],
+    "venue": "2020 IEEE Computer Society Annual Symposium on VLSI (ISVLSI), 126-131, 2020",
+    "year": "2020",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:R3hNpaxXUhUC"
+  },
+  {
+    "title": "Constant depth bucket brigade quantum ram circuits without introducing ancillae",
+    "authors": [
+      "A Paler",
+      "O Oumarou",
+      "R Basmadjian"
+    ],
+    "venue": "arXiv preprint arXiv:2002.09340 24, 2020",
+    "year": "2020",
+    "category": "arXiv",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:HDshCWvjkbEC"
+  },
+  {
+    "title": "Optimized charging of pv-batteries for households using real-time pricing scheme: A model and heuristics-based implementation",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Electronics 9 (1), 113, 2020",
+    "year": "2020",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:hFOr9nPyWt4C"
+  },
+  {
+    "title": "E-mobility systems architecture: a model-based framework for managing complexity and interoperability",
+    "authors": [
+      "B Kirpes",
+      "P Danner",
+      "R Basmadjian",
+      "H De Meer",
+      "C Becker"
+    ],
+    "venue": "Energy Informatics 2 (1), 1-31, 2019",
+    "year": "2019",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:qUcmZB5y_30C"
+  },
+  {
+    "title": "An interoperable reservation system for public electric vehicle charging stations: A case study in Germany",
+    "authors": [
+      "R Basmadjian",
+      "B Kirpes",
+      "J Mrkos",
+      "M Cuchý",
+      "S Rastegar"
+    ],
+    "venue": "Proceedings of the 1st ACM International Workshop on Technology Enablers and …, 2019",
+    "year": "2019",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:-f6ydRqryjwC"
+  },
+  {
+    "title": "Clifford gate optimisation and t gate scheduling: Using queueing models for topological assemblies",
+    "authors": [
+      "A Paler",
+      "R Basmadjian"
+    ],
+    "venue": "2019 IEEE/ACM International Symposium on Nanoscale Architectures (NANOARCH), 1-5, 2019",
+    "year": "2019",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:IWHjjKOFINEC"
+  },
+  {
+    "title": "Energy Management of Large-scale Distributed Systems",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Universität Passau, 2019",
+    "year": "2019",
+    "category": "Books",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:j3f4tGmQtD8C"
+  },
+  {
+    "title": "Flexibility-based energy and demand management in data centers: a case study for cloud computing",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Energies 12 (17), 3301, 2019",
+    "year": "2019",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:hC7cP41nSMkC"
+  },
+  {
+    "title": "A heuristics-based policy to reduce the curtailment of solar-power generation empowered by energy-storage systems",
+    "authors": [
+      "R Basmadjian",
+      "H De Meer"
+    ],
+    "venue": "Electronics 7 (12), 349, 2018",
+    "year": "2018",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:dhFuZR0502QC"
+  },
+  {
+    "title": "Security challenges in control network protocols: A survey",
+    "authors": [
+      "A Volkova",
+      "M Niedermeier",
+      "R Basmadjian",
+      "H de Meer"
+    ],
+    "venue": "IEEE Communications Surveys & Tutorials 21 (1), 619-639, 2018",
+    "year": "2018",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:QIV2ME_5wuYC"
+  },
+  {
+    "title": "Modelling and analysing conservative governor of DVFS-enabled processors",
+    "authors": [
+      "R Basmadjian",
+      "H de Meer"
+    ],
+    "venue": "Proceedings of the Ninth International Conference on Future Energy Systems …, 2018",
+    "year": "2018",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:mVmsd5A6BfQC"
+  },
+  {
+    "title": "Discrete-event modeling of a high-performance computing cluster with service rate control",
+    "authors": [
+      "A Rumyantsev",
+      "T Morozova",
+      "R Basmadjian"
+    ],
+    "venue": "2018 22nd Conference of Open Innovations Association (FRUCT), 224-231, 2018",
+    "year": "2018",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:9ZlFYXVOiuMC"
+  },
+  {
+    "title": "Hidden storage in data centers: Gaining flexibility through cooling systems",
+    "authors": [
+      "R Basmadjian",
+      "Y Ghiassi-Farrokhfal",
+      "A Vishwanath"
+    ],
+    "venue": "International Conference on Measurement, Modelling and Evaluation of …, 2018",
+    "year": "2018",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:4DMP91E08xMC"
+  },
+  {
+    "title": "Demand-Side Flexibility and Supply-Side Management: The Use Case of Data Centers and Energy Utilities",
+    "authors": [
+      "R Basmadjian",
+      "F Niedermeier",
+      "H de Meer"
+    ],
+    "venue": "Engineering and Management of Data Centers: An IT Service Management …, 2017",
+    "year": "2017",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:qxL8FJ1GzNcC"
+  },
+  {
+    "title": "EV Charging Coordination to secure Power Grid Stability",
+    "authors": [
+      "B Kirpes",
+      "S Klingert",
+      "R Basmadjian",
+      "H de Meer",
+      "M Eider",
+      "M Perez Ortega"
+    ],
+    "venue": "1st E-Mobility Power System Integration Symposium (Berlin), 2017",
+    "year": "2017",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:aqlVkmm33-oC"
+  },
+  {
+    "title": "Seamless electromobility",
+    "authors": [
+      "M Eider",
+      "D Sellner",
+      "A Berl",
+      "R Basmadjian",
+      "H de Meer",
+      "S Klingert",
+      "..."
+    ],
+    "venue": "Proceedings of the Eighth International Conference on Future Energy Systems …, 2017",
+    "year": "2017",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:_kc_bZDykSQC"
+  },
+  {
+    "title": "Making data centers fit for demand response: Introducing GreenSDA and GreenSLA contracts",
+    "authors": [
+      "R Basmadjian",
+      "JF Botero",
+      "G Giuliani",
+      "X Hesselbach",
+      "S Klingert",
+      "..."
+    ],
+    "venue": "IEEE transactions on smart grid 9 (4), 3453-3464, 2016",
+    "year": "2016",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:ULOm3_A8WrAC"
+  },
+  {
+    "title": "Modelling performance and power consumption of utilisation-based DVFS using M/M/1 queues",
+    "authors": [
+      "R Basmadjian",
+      "F Niedermeier",
+      "H de Meer"
+    ],
+    "venue": "Proceedings of the Seventh International Conference on Future Energy Systems …, 2016",
+    "year": "2016",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:KlAtU1dfN6UC"
+  },
+  {
+    "title": "Green data centers",
+    "authors": [
+      "R Basmadjian",
+      "P Bouvry",
+      "GD Costa",
+      "L Gyarmati",
+      "D Kliazovich",
+      "S Lafond",
+      "..."
+    ],
+    "venue": "Large‐Scale Distributed Systems and Energy Efficiency: A Holistic View, 159-196, 2015",
+    "year": "2015",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:eQOLeE2rZwMC"
+  },
+  {
+    "title": "Data centres’ power profile selecting policies for demand response: insights of green supply demand agreement",
+    "authors": [
+      "R Basmadjian",
+      "L Müller",
+      "H De Meer"
+    ],
+    "venue": "Ad Hoc Networks 25, 581-594, 2015",
+    "year": "2015",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:_FxGoFyzp5QC"
+  },
+  {
+    "title": "Plug4green: A flexible energy-aware vm manager to fit data centre particularities",
+    "authors": [
+      "C Dupont",
+      "F Hermenier",
+      "T Schulze",
+      "R Basmadjian",
+      "A Somov",
+      "G Giuliani"
+    ],
+    "venue": "Ad Hoc Networks 25, 505-519, 2015",
+    "year": "2015",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:zYLM7Y9cAGgC"
+  },
+  {
+    "title": "Energy-aware approaches for HPC systems",
+    "authors": [
+      "R Basmadjian",
+      "G Da Costa",
+      "GLT Chetsa",
+      "L Lefevre",
+      "A Oleksiak",
+      "..."
+    ],
+    "venue": "High-Performance Computing on Complex Environments, 346, 2014",
+    "year": "2014",
+    "category": "Book Chapters",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:LkGwnXOMwfcC"
+  },
+  {
+    "title": "GreenSDAs leveraging power adaption collaboration between energy provider and data centres",
+    "authors": [
+      "R Basmadjian",
+      "F Niedermeier",
+      "G Lovasz",
+      "H De Meer",
+      "S Klingert"
+    ],
+    "venue": "2013 Sustainable Internet and ICT for Sustainability (SustainIT), 1-9, 2013",
+    "year": "2013",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:Tyk-4Ss8FVUC"
+  },
+  {
+    "title": "A generic architecture for demand response: The all4green approach",
+    "authors": [
+      "R Basmadjian",
+      "G Lovasz",
+      "M Beck",
+      "H De Meer",
+      "X Hesselbach-Serra",
+      "..."
+    ],
+    "venue": "2013 International Conference on Cloud and Green Computing, 464-471, 2013",
+    "year": "2013",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:Y0pCki6q_DkC"
+  },
+  {
+    "title": "A generic methodology to derive empirical power consumption prediction models for multi-core processors",
+    "authors": [
+      "R Basmadjian",
+      "S Rainer",
+      "H De Meer"
+    ],
+    "venue": "2013 International Conference on Cloud and Green Computing, 167-174, 2013",
+    "year": "2013",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:0EnyYjriUFMC"
+  },
+  {
+    "title": "Future Internet services and architectures: trends and visions",
+    "authors": [
+      "H de Meer",
+      "KA Hummel",
+      "R Basmadjian"
+    ],
+    "venue": "Telecommunication Systems 51 (4), 219-220, 2012",
+    "year": "2012",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:UeHWp8X0CEIC"
+  },
+  {
+    "title": "Cloud computing and its interest in saving energy: the use case of a private cloud",
+    "authors": [
+      "R Basmadjian",
+      "H De Meer",
+      "R Lent",
+      "G Giuliani"
+    ],
+    "venue": "Journal of Cloud Computing: Advances, Systems and Applications 1 (1), 1-25, 2012",
+    "year": "2012",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:9yKSN-GCB0IC"
+  },
+  {
+    "title": "Energy-aware job scheduler for high-performance computing",
+    "authors": [
+      "O Mämmelä",
+      "M Majanen",
+      "R Basmadjian",
+      "H De Meer",
+      "A Giesler",
+      "..."
+    ],
+    "venue": "Computer Science-Research and Development 27 (4), 265-275, 2012",
+    "year": "2012",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:2osOgNQ5qMEC"
+  },
+  {
+    "title": "Modelling and analysing the power consumption of idle servers",
+    "authors": [
+      "R Basmadjian",
+      "F Niedermeier",
+      "H De Meer"
+    ],
+    "venue": "2012 Sustainable Internet and ICT for Sustainability (SustainIT), 1-9, 2012",
+    "year": "2012",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:qjMakFHDy7sC"
+  },
+  {
+    "title": "Evaluating and modeling power consumption of multi-core processors",
+    "authors": [
+      "R Basmadjian",
+      "H De Meer"
+    ],
+    "venue": "2012 Third International Conference on Future Systems: Where Energy …, 2012",
+    "year": "2012",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:u-x6o8ySG0sC"
+  },
+  {
+    "title": "Special Issue on Future Internet Services and Architectures: Trends and Visions",
+    "authors": [
+      "H De Meer",
+      "KA Hummel",
+      "R Basmadjian"
+    ],
+    "venue": "Springer, 2012",
+    "year": "2012",
+    "category": "Books",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:M3ejUd6NZC8C"
+  },
+  {
+    "title": "A methodology to predict the power consumption of servers in data centres",
+    "authors": [
+      "R Basmadjian",
+      "N Ali",
+      "F Niedermeier",
+      "H De Meer",
+      "G Giuliani"
+    ],
+    "venue": "Proceedings of the 2nd international conference on energy-efficient …, 2011",
+    "year": "2011",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:u5HHmVD_uO8C"
+  },
+  {
+    "title": "An Arbitrary 2D Structured Replica Control Protocol",
+    "authors": [
+      "R Basmadjian",
+      "H de Meer"
+    ],
+    "venue": "17th GI/ITG Conference on Communication in Distributed Systems (KiVS 2011), 2011",
+    "year": "2011",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:ufrVoPGSRksC"
+  },
+  {
+    "title": "Energy efficient resource allocation strategy for cloud data centres",
+    "authors": [
+      "DM Quan",
+      "R Basmadjian",
+      "H De Meer",
+      "R Lent",
+      "T Mahmoodi",
+      "D Sannelli",
+      "..."
+    ],
+    "venue": "Computer and information sciences II, 133-141, 2011",
+    "year": "2011",
+    "category": "Journals",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:d1gkVwhDpl0C"
+  },
+  {
+    "title": "An approach to reduce the energy cost of the arbitrary tree replication protocol",
+    "authors": [
+      "R Basmadjian",
+      "H de Meer"
+    ],
+    "venue": "Proceedings of the 1st International Conference on Energy-Efficient …, 2010",
+    "year": "2010",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:YsMSGLbcyi4C"
+  },
+  {
+    "title": "Modeling Power Consumption of the G-Lab Platform to Enable an Energy-Efficient Provision of Services",
+    "authors": [
+      "G Lovász",
+      "F Niedermeier",
+      "N Ali",
+      "R Basmadjian",
+      "H de Meer"
+    ],
+    "venue": "Proc. of the 6th GI/ITG KuVS Workshop on Future Internet (KuVS 2010), 2010",
+    "year": "2010",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:hqOjcs7Dif8C"
+  },
+  {
+    "title": "An arbitrary tree-structured replica control protocol",
+    "authors": [
+      "R Basmadjian"
+    ],
+    "venue": "Thèse de doctorat, Université Paul Sabatier, Toulouse, France, 2008",
+    "year": "2008",
+    "category": "Books",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:Se3iqnhoufwC"
+  },
+  {
+    "title": "How to improve the scalability of read/write operations with dynamic reconfiguration of a tree-structured coterie",
+    "authors": [
+      "I Frain",
+      "R Basmadjian",
+      "JP Bahsoun",
+      "A M'zoughi"
+    ],
+    "venue": "2006 International Conference on Parallel Processing Workshops (ICPPW'06 …, 2006",
+    "year": "2006",
+    "category": "Conferences and Workshops",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=rl6u8YoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=rl6u8YoAAAAJ:WF5omc3nYNoC"
+  }
+]
